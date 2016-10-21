@@ -1,0 +1,16 @@
+Welcome to the hello-worlds wiki!
+
+Why WebVR and A-Frame
+* Easy setup
+* Suited when you come from web
+
+
+Other apps
+* Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
+* The planets VR http://www.vrbites.com/games/the-planets-vr/
+* Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
+
+
+App goals
+* Learn
+* _Interactive_ VR experience: spin the planets, etc.
