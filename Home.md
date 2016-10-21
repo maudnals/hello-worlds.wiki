@@ -3,7 +3,7 @@ Welcome to the hello-worlds wiki!
 # Why WebVR and A-Frame
 * Easy setup
 * Suited when you come from web
-* An experience for all
+* An experience for all. Democratic VR.
 
 # Other apps
 * Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
