@@ -16,3 +16,7 @@ Welcome to the hello-worlds wiki!
 
 # Pluto or not pluto
 Not Pluto. Let's be modern.
+
+# Concept
+Full UX pyramid?
+Not exactly, visual is out for now.
