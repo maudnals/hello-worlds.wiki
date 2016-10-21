@@ -6,6 +6,7 @@
 
 # Nice
 * Texturing
+* Rings
 * Up-down flow movement
 * Glow on focus
 * Shooting stars
@@ -15,3 +16,4 @@
 * Smokey planets are smokey
 * Pluto "Not cool, guys"
 * Reactions when next to one another, like octagon animal cards at AWE
+* Grab!
