@@ -7,7 +7,7 @@
 # Nice
 * Texturing
 * Up-down flow movement
-* Glow
+* Glow on focus
 * Shooting stars
 
 # Maybe
