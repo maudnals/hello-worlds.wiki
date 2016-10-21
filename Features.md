@@ -2,6 +2,7 @@
 * Real-scale
 * Touch to get info
 * Other interactions: spin at real speed, etc
+* Basic visual design for info
 
 # Nice
 * Texturing
