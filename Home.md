@@ -13,3 +13,6 @@ Welcome to the hello-worlds wiki!
 # App goals
 * Learn
 * _Interactive_ VR experience: spin the planets, etc.
+
+# Pluto or not pluto
+Not Pluto. Let's be modern.
