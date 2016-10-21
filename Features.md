@@ -1,0 +1,16 @@
+# Core
+* Real-scale
+* Touch to get info
+* Other interactions: spin at real speed, etc
+
+# Nice
+* Texturing
+* Up-down flow movement
+* Glow
+* Shooting stars
+
+# Maybe
+* Moons
+* Smokey planets are smokey
+* Pluto "Not cool, guys"
+* Reactions when next to one another, like octagon animal cards at AWE
