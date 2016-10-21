@@ -15,7 +15,7 @@ Welcome to the hello-worlds wiki!
 * _Interactive_ VR experience: spin the planets, etc.
 
 # Pluto or not pluto
-Not Pluto. Let's be modern.
+Not Pluto. This is 2016.
 
 # Concept
 Full UX pyramid?
