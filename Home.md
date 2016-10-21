@@ -11,7 +11,8 @@ Welcome to the hello-worlds wiki!
 * Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
 
 # App goals
-* Learn
+* Learn one info per planet by making it visual
+* No numbers, just comparisons
 * _Interactive_ VR experience: spin the planets, etc.
 
 # Pluto or not pluto
