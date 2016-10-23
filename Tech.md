@@ -1,5 +1,7 @@
 * Deploy so that you can try it on an HMD as early as possible. To do so: 
 ** I deployed the project in GitHub pages on the second day 
 ** I followed the simple steps at https://aframe.io/docs/0.1.0/guide/entering-vr.html 
+
 That was it. Then, I could access the project in a mobile browser **in VR** on the URL https://maudnals.github.io/hello-worlds/
+
 * install Kframe, useful for text and templating
