@@ -27,7 +27,7 @@ Games:
 ** Spin the planets
 ** ...
 * Targeted to kids
-* UX that follows the good practices
+* State-of-the-art UX
 
 # Pluto or not pluto
 Not Pluto. This is 2016.
