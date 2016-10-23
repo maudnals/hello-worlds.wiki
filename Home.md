@@ -14,6 +14,7 @@ Very good looking, but lots of head movement to get the info + info content not 
 ** VR Cosmos
 * WebVR:
 ** http://www.vivekc.com/diving-into-webvr-oculus-rift-dk2/ http://www.vivekc.com/wp-content/uploads/2015/webvr/webvr_vivek_planets.html Uninformative, beautiful
+** https://searchingplanet.withgoogle.com/vr/en/ Poetic.
 Games:
 * http://amberroy.github.io/vr-planet-chase/vrplanetchase.html
 
