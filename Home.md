@@ -21,10 +21,13 @@ Games:
 
 # App goals
 * Educational (unlike VR Cosmos Android app)
-* Highly interactive (unlike VR Cosmos Android app)
-* Learn one info per planet by making it visual
-* No numbers, just comparisons
-* _Interactive_ VR experience: spin the planets, etc.
+** One info per planet by making it visual
+** No numbers, just comparisons?
+* Highly interactive (unlike VR Cosmos Android app), for me to learn
+** Spin the planets
+** ...
+* Targeted to kids
+* UX that follows the good practices
 
 # Pluto or not pluto
 Not Pluto. This is 2016.
