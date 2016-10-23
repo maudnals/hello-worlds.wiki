@@ -6,11 +6,16 @@ Welcome to the hello-worlds wiki!
 * An experience for all. Democratic VR.
 
 # Other apps
-* Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
-* The planets VR http://www.vrbites.com/games/the-planets-vr/
-* Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
+* Android apps:
+** Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
+** The planets VR http://www.vrbites.com/games/the-planets-vr/
+** Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
 Very good looking, but lots of head movement to get the info + info content not very educational.
-* VR Cosmos Android app
+** VR Cosmos
+* WebVR:
+** http://www.vivekc.com/diving-into-webvr-oculus-rift-dk2/ http://www.vivekc.com/wp-content/uploads/2015/webvr/webvr_vivek_planets.html Uninformative, beautiful
+Games:
+* http://amberroy.github.io/vr-planet-chase/vrplanetchase.html
 
 # App goals
 * Educational (unlike VR Cosmos Android app)
