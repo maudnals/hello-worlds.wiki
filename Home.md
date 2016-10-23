@@ -37,6 +37,7 @@ Full UX pyramid?
 Not exactly, visual is out for now.
 
 # How
-I wanted to test very early with a VR device instead of staying in the browser.
-So I deployed in Github pages on the second day, and then followed the simple steps there https://aframe.io/docs/0.1.0/guide/entering-vr.html
-Then I could simply access in on mobile there: https://maudnals.github.io/hello-worlds/
+I wanted to test very early with a VR device instead of staying in the browser. To do so:
+* I deployed the project in GitHub pages on the second day
+* I followed the simple steps at https://aframe.io/docs/0.1.0/guide/entering-vr.html
+That was it. Then, I could access the project in a mobile browser **in VR** on the URL https://maudnals.github.io/hello-worlds/
