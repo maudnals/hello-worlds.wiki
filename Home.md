@@ -32,3 +32,7 @@ Not Pluto. This is 2016.
 # Concept
 Full UX pyramid?
 Not exactly, visual is out for now.
+
+# How
+I wanted to test very early with a VR device instead of staying in the browser.
+So I deployed in Github pages on the second day, and then followed the simple steps there https://aframe.io/docs/0.1.0/guide/entering-vr.html
