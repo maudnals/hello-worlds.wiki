@@ -12,6 +12,8 @@ Welcome to the hello-worlds wiki!
 * VR Space Android app
 
 # App goals
+* Educational (unlike VR Sace Android app)
+* Highly interactive (unlike VR Sace Android app)
 * Learn one info per planet by making it visual
 * No numbers, just comparisons
 * _Interactive_ VR experience: spin the planets, etc.
