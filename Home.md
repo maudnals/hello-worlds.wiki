@@ -9,6 +9,7 @@ Welcome to the hello-worlds wiki!
 * Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
 * The planets VR http://www.vrbites.com/games/the-planets-vr/
 * Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
+* VR Space Android app
 
 # App goals
 * Learn one info per planet by making it visual
