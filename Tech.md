@@ -4,4 +4,4 @@
 
 That was it. Then, I could access the project in a mobile browser **in VR** on the URL https://maudnals.github.io/hello-worlds/
 
-* install Kframe, useful for text and templating
+* Install Kframe, useful for text and **templating**, i.e. clean code
