@@ -6,3 +6,6 @@ That was it. Then, I could access the project in a mobile browser **in VR** on t
 
 * Install Kframe, useful for text and **templating**, i.e. clean and light code.
 https://github.com/ngokevin/kframe
+
+* Install handlebars (idk how to not use them)
+http://handlebarsjs.com/installation.html
