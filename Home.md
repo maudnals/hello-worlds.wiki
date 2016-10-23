@@ -9,11 +9,12 @@ Welcome to the hello-worlds wiki!
 * Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en
 * The planets VR http://www.vrbites.com/games/the-planets-vr/
 * Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
-* VR Space Android app
+Very good looking, but lots of head movement to get the info + info content not very educational.
+* VR Cosmos Android app
 
 # App goals
-* Educational (unlike VR Sace Android app)
-* Highly interactive (unlike VR Sace Android app)
+* Educational (unlike VR Cosmos Android app)
+* Highly interactive (unlike VR Cosmos Android app)
 * Learn one info per planet by making it visual
 * No numbers, just comparisons
 * _Interactive_ VR experience: spin the planets, etc.
