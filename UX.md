@@ -1,4 +1,4 @@
-![UX pyramid](https://postimg.org/image/m0ho3dx2r/)
+![UX pyramid](https://s21.postimg.org/pk3lt6zsn/20161023_141020.jpg)
 
 
 # Comfortable angles
