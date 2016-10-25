@@ -7,5 +7,5 @@ That was it. Then, I could access the project in a mobile browser **in VR** on t
 * Install Kframe, useful for text and **templating**, i.e. clean and light code.
 https://github.com/ngokevin/kframe
 
-* AFRAME uses an entity-component-system pattern 
-    ** Component: a reusable and modular chunk of data that plugged into an entity to add appearance, behavior, and/or functionality.
+* AFRAME uses an entity-component-system pattern
+** Component: a reusable and modular chunk of data that is plugged into an entity to add appearance, behavior, and/or functionality.
