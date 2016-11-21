@@ -26,7 +26,7 @@ Games:
 * Highly interactive (unlike VR Cosmos Android app), for me to learn
 ** Spin the planets
 ** ...
-* Targeted to kids
+* Targeting kids
 * State-of-the-art UX
 
 # Pluto or not pluto
