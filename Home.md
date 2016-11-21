@@ -3,7 +3,7 @@ Welcome to the hello-worlds wiki!
 # Why WebVR and A-Frame
 * Easy setup
 * Suited when you come from web
-* An experience for all. Democratic VR.
+* An experience for all - one click away, right in your phone's browser.
 
 # Other apps
 * Android apps:
