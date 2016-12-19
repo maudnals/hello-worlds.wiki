@@ -48,5 +48,9 @@ Nice... but:
 Your browser does not support the video tag.
 </video>
 
+[![Simple planet rotation](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/simple-rotation.jpg)](https://www.youtube.com/watch?v=_rmosxATFK0&feature=youtu.be)
+
+--> Feels a little off, don't you think?
+
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
