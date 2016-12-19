@@ -38,7 +38,7 @@ Nice... but:
 
 # Animations
 * Had to use a texture, otherwise rotation on a sphere is invisible!
-* No need for specific images for spehere textures: a basic rectangle is enough !
+* No need for specific images for sphere textures: a basic rectangle is enough !
 * Sources: 
 ** http://www.solarsystemscope.com/textures/
 ** https://textures.forrest.cz/textures/library/maps/Jupiter.jpg
