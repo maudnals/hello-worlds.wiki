@@ -29,5 +29,14 @@ Mountain background: perspective collision.
 ![NightSky background: grounding + no perspective collision + neck comfort OK](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
 NightSky background: grounding + no perspective collision + neck comfort OK
 
+# Textures
+![Textured planets](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Textured.png)
+Nice... but:
+* Slow
+* No easy transition
+==> Use css colors instead
+
+
+
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
