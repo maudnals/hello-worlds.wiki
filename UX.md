@@ -39,6 +39,9 @@ Nice... but:
 # Animations
 * Had to use a texture, otherwise rotation on a sphere is invisible!
 * No need for specific images for spehere textures: a basic rectangle is enough !
+* Sources: 
+** gg  
+** https://textures.forrest.cz/textures/library/maps/Jupiter.jpg
 
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
