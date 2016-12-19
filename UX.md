@@ -36,7 +36,9 @@ Nice... but:
 * No easy transition
 ==> Use css colors instead
 
-
+# Animations
+* Had to use a texture, otherwise rotation on a sphere is invisible!
+* No need for specific images for spehere textures: a basic rectangle is enough !
 
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
