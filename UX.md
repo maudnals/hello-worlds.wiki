@@ -18,5 +18,7 @@ https://www.flickr.com/photos/carlosmartindiaz/21390147366/sizes/k/
 https://www.flickr.com/photos/109602861@N02/11081828045/sizes/k/
 * Mountains didn't work, because to avoid perspective collisions I'd have had to put the planets real high => neck angle too uncomfortable. Low horizon, low info density pics works better. 
 
+![With mountains: perspective collision](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Mountains-Screenshot.png)
+
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
