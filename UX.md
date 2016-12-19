@@ -10,7 +10,7 @@
 # Horizon/ground
 * Black background: a false good idea
 I wanted it to be immersive, but the black background turned out to be a bad idea.
-![Black background: no grounding](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Mountains-Screenshot.png)
+![Black background: no grounding](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/PlainBlack-Screenshot.png)
 Black background: no grounding
 
 --> Fix: change black background to a gradient/deep one (although it makes no physical sense in space!). Guideline taken from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3.
