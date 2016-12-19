@@ -48,11 +48,10 @@ Nice... but:
 Your browser does not support the video tag.
 </video>
 
-[![Simple planet rotation](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/simple-rotation.jpg)](https://youtu.be/_rmosxATFK0)
+[Simple planet rotation](https://youtu.be/_rmosxATFK0)
 
-[linkname](https://youtu.be/_rmosxATFK0)
-
---> Feels a little off, don't you think?
+--> Feels a little off, don't you think? 
+--> I wanted to add a smooth floating effect
 
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
