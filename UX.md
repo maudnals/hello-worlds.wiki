@@ -42,6 +42,11 @@ Nice... but:
 * Sources: 
 ** http://www.solarsystemscope.com/textures/
 ** https://textures.forrest.cz/textures/library/maps/Jupiter.jpg
+* Simple rotation:
+<video width="320" height="240" autoplay>
+  <source src="img/simple-rotation.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
 
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
