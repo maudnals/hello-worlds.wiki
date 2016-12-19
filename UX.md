@@ -12,5 +12,10 @@
 Guideline taken from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
 --> Fix: change black background to http://7-themes.com/6924482-cool-horizon.html (although it makes no physical sense in space!)
 
+Background img tests:
+https://www.flickr.com/photos/krofeilz/8414048994/in/photolist-dPwcCf-6JrYQB-CXdMWC-nV46Hz-jk1Byv-dr8yz2-CddPPL-k7skuL-6NSB6z-FDSq3X-jrr41P-gKWh16-emqnBa-6zhwMP-bCBy3M-pZaUUw-6NDPTd-3d7csV-bdWPb2-7YZhCR-dummpt-cH6Hs5-66avSX-7rStBS-6Q3ra4-bn47C-aqFeJR-6E6An1-5C3Bcx-52ftoS-67978h-6mMhEL-82H8gR-71PFgq-6ur894-e7DCvN-jUDpx-egJf5M-71HFv5-Bh5wPz-9tyV8j-aqFeK6-4mbnVe-6hzdPp-5kw1UX-672mBa-8H121L-6u3erR-5NM3ud-6kPqap
+https://www.flickr.com/photos/carlosmartindiaz/21390147366/sizes/k/
+https://www.flickr.com/photos/109602861@N02/11081828045/sizes/k/
+
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
