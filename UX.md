@@ -40,6 +40,7 @@ Nice... but:
 * Had to use a texture, otherwise rotation on a sphere is invisible!
 * No need for specific images for spehere textures: a basic rectangle is enough !
 * Sources: 
+** http://www.solarsystemscope.com/nexus/content/planet_textures/texture_neptune.jpg
 ** gg  
 ** https://textures.forrest.cz/textures/library/maps/Jupiter.jpg
 
