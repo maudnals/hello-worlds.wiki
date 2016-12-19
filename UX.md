@@ -25,6 +25,8 @@ Mountain background: perspective collision.
 
 * NightSky background: a fair deal
 
+![NightSky background: grounding + no perspective collision + neck comfort OK](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
+NightSky background: grounding + no perspective collision + neck comfort OK
 
 # Contextual reticle
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
