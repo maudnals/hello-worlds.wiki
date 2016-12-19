@@ -14,6 +14,7 @@ I wanted it to be immersive, but the black background turned out to be a bad ide
 Black background: no grounding
 
 --> Fix: change black background to a gradient/deep one (although it makes no physical sense in space!). Guideline taken from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3.
+The img needs to be [equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) (Check this [Flickr](https://www.flickr.com/groups/equirectangular/) collection)
 
 * Cool mountain background: cool... but uncomfortable
 
