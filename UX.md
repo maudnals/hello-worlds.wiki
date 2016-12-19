@@ -4,7 +4,8 @@
 # Comfortable angles
 
 1st thing I noticed (thanks to trying in a real headset): Displaying planets in circles requires me to turn my head a lot.
---> Fix: Follow guidelines from
+--> Fix: Follow guidelines from https://medium.com/@hitsmachines/practical-vr-ce80427e8e9d#.tx03acsi7
+=> 144* (77*2) without too much strain.
 
 # Horizon/ground
 
