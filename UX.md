@@ -48,7 +48,9 @@ Nice... but:
 Your browser does not support the video tag.
 </video>
 
-[![Simple planet rotation](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/simple-rotation.jpg)](https://www.youtube.com/watch?v=_rmosxATFK0&feature=youtu.be)
+[![Simple planet rotation](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/simple-rotation.jpg)](https://youtu.be/_rmosxATFK0)
+
+[linkname](https://youtu.be/_rmosxATFK0)
 
 --> Feels a little off, don't you think?
 
