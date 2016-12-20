@@ -58,3 +58,9 @@ Your browser does not support the video tag.
 Reticle animation:
 ~easeOutBack~ -> easeInOutQuint
 http://easings.net/
+
+# Info
+https://www.washingtonpost.com/video/mars/public/ makes me realize that sound might be most suited
+
+# Layout???
+Smooth rotation like in http://stampswebdesign.com/withersc/hud/index.html ?
