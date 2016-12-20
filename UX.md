@@ -57,3 +57,4 @@ Your browser does not support the video tag.
 --> Fix: follow guidelines from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3
 Reticle animation:
 ~easeOutBack~ -> easeInOutQuint
+http://easings.net/
