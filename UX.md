@@ -1,5 +1,36 @@
 ![UX pyramid](https://s21.postimg.org/pk3lt6zsn/20161023_141020.jpg)
 
+# Horizon/ground
+* Black background: a false good idea
+I wanted it to be immersive, but the black background turned out to be a bad idea.
+![Black background: no grounding](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/PlainBlack-Screenshot.png)
+Black background: no grounding
+--> Fix: change black background to a gradient/deep one (although it makes no physical sense in space!). Guideline taken from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3.
+The img needs to be [equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) (Check this [Flickr](https://www.flickr.com/groups/equirectangular/) collection)
+![NightSky background](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
+Too many disturbing lights -> need lower info density pic.
+
+# Background - Neck angles - Position: a strong overlap
+
+* If background has relief: 
+To avoid perspective collisions I need to put the planets really high in the sky => neck angle too uncomfortable. 
+![Mountain background: perspective collision](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Mountains-Screenshot.png)
+Mountain background: perspective collision.
+
+--> Low horizon pic? No need!
+Fix: play on camera position, mostly Y (but x also helps to avoid the mountain zone!)
+Another upside is that it makes it less earth-looking, which is good: I'm on a sort of asteroid.
+
+![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-flat.png)
+![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-spherical.png)
+
+
+* NightSky background: a fair deal
+
+![NightSky background: grounding + no perspective collision + neck comfort OK](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
+NightSky background: grounding + no perspective collision + neck comfort OK
+
+
 
 # Comfortable angles
 
@@ -7,27 +38,7 @@
 --> Fix: Follow guidelines from https://medium.com/@hitsmachines/practical-vr-ce80427e8e9d#.tx03acsi7
 => 144* (77*2) without too much strain.
 
-# Horizon/ground
-* Black background: a false good idea
-I wanted it to be immersive, but the black background turned out to be a bad idea.
-![Black background: no grounding](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/PlainBlack-Screenshot.png)
-Black background: no grounding
 
---> Fix: change black background to a gradient/deep one (although it makes no physical sense in space!). Guideline taken from https://uxdesign.cc/design-practices-in-virtual-reality-f900f5935826#.v0ci7seo3.
-The img needs to be [equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) (Check this [Flickr](https://www.flickr.com/groups/equirectangular/) collection)
-
-* Cool mountain background: cool... but uncomfortable
-
-To avoid perspective collisions I had to put the planets really high in the sky => neck angle too uncomfortable. 
-![Mountain background: perspective collision](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Mountains-Screenshot.png)
-Mountain background: perspective collision.
-
---> Instead: a low horizon, low info density pic works better. 
-
-* NightSky background: a fair deal
-
-![NightSky background: grounding + no perspective collision + neck comfort OK](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
-NightSky background: grounding + no perspective collision + neck comfort OK
 
 # Textures
 ![Textured planets](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Textured.png)
