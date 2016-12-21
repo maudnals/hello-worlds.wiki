@@ -19,6 +19,6 @@ For instance, updateView() covers updateSky(), updatePlanets() and updateText().
 Call from elsewhere via renderer().updateView();
 
 ## Learnings 
-// Everything must be an entity, can't wrap stuff in a div!
-// Animations (+ transitions) are tricky. Esp. visibility
-// Document.addEventListener("DOMContentLoaded")
+* Everything must be an entity, can't wrap stuff in a div!  
+* Animations (+ transitions) are tricky, esp. visibility.  
+* Document.addEventListener("DOMContentLoaded")
