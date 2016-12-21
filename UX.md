@@ -21,8 +21,8 @@ Mountain background: perspective collision.
 Fix: play on camera position, mostly Y (but x also helps to avoid the mountain zone!)
 Another upside is that it makes it less earth-looking, which is good: I'm on a sort of asteroid.
 
-![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-flat.png)
-![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-spherical.png)
+![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-Flat.png)
+![Spherical](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-spherical.png)
 
 
 * NightSky background: a fair deal
