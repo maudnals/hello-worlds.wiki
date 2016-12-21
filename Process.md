@@ -1,4 +1,4 @@
-#1 Global layout
+### #1 Global layout
 #2 Cursor feedback
 #3 Selected planet: proper immersion and display text
 #4 Redesign layout: organize planets by cluster (and not in a circle because that's cool BUT turn too and scientifically incorrect (misleading) and too human-centered
@@ -9,4 +9,4 @@ Click: info
 #7 Voice support
 ----
 #10 Easter eggs (eg Pluto in the curiosity zone)
-#11 Performance improvements
+#11 Performance imporvements
