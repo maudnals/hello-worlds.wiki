@@ -1,19 +1,19 @@
 # Core
 * Real-scale
-* Touch to get info
-* Other interactions: spin at real speed, etc
-* Basic visual design for info
+* Touch a planet to get info
+* Basic visual/interaction design for info
+* Full browser support
 
 # Nice
 * Texturing
-* Rings
-* Up-down flow movement
-* Glow on focus
-* Shooting stars
+* Advanced visual design/interaction design for info
+* Other interactions: spin at real speed, etc
 
-# Maybe
+# Cake icing
+* Up-down flow movement
+* Shooting stars, planet rings, etc
 * Moons
 * Smokey planets are smokey
 * Pluto "Not cool, guys"
-* Reactions when next to one another, like octagon animal cards at AWE
 * Grab!
+* Reactions when next to one another, like octagon animal cards at AWE
