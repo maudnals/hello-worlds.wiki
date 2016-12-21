@@ -12,8 +12,13 @@ https://github.com/ngokevin/kframe
 
 Src favicon http://www.favicon.cc/?action=icon&file_id=872831
 
-## JS pattern 
+## JS patterns 
 Revealing module pattern.
 For instance, updateView() covers updateSky(), updatePlanets() and updateText().
 => Make a variable-function called renderer, only updateView needs to be exposed.
 Call from elsewhere via renderer().updateView();
+
+## Learnings 
+// Everything must be an entity, can't wrap stuff in a div!
+// Animations (+ transitions) are tricky. Esp. visibility
+// Document.addEventListener("DOMContentLoaded")
