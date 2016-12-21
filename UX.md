@@ -24,13 +24,8 @@ Another upside is that it makes it less earth-looking, which is good: I'm on a s
 ![Flat](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-Flat.png)
 ![Spherical](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Background-spherical.png)
 
-
-* NightSky background: a fair deal
-
-![NightSky background: grounding + no perspective collision + neck comfort OK](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/NightSky-Screenshot.png)
-NightSky background: grounding + no perspective collision + neck comfort OK
-
-
+Mountain background: Grounding + low-density information + No perspective collision + Neck comfort OK thanks to camera trick.
+=> Grounding + low-density information must be inherent to your image, but for the rest a camera position/rotation change can do the trick. BTW low-density information can be attained by darkening the background.
 
 # Comfortable angles
 
