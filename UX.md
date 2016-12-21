@@ -63,4 +63,9 @@ http://easings.net/
 https://www.washingtonpost.com/video/mars/public/ makes me realize that sound might be most suited
 
 # Layout???
-Smooth rotation like in http://stampswebdesign.com/withersc/hud/index.html ?
+![User in the center and all planets around him](https://raw.githubusercontent.com/wiki/maudnals/hello-worlds/img/Layout-Circle.png)
+--> Too much head turning!
+=> Smooth rotation like in http://stampswebdesign.com/withersc/hud/index.html ?
+--> Not good for spatial memory!
+===> Idea: organise planets in clusters. 
+That way, I can also more easily add other planets, and even talk about potential future homes! From design constraints was born a new idea... as always!
