@@ -9,4 +9,5 @@ Click: info
 ### #7 Voice support
 ----
 ### #10 Easter eggs (eg Pluto in the curiosity zone)
-### #11 Performance imporvements
+### #11 Performance improvements
+With Chrome Audits + Lighthouse extension
