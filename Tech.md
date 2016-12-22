@@ -14,6 +14,7 @@ Src favicon http://www.favicon.cc/?action=icon&file_id=872831
 
 ## JS patterns 
 Revealing module pattern.
+https://toddmotto.com/mastering-the-module-pattern/
 For instance, updateView() covers updateSky(), updatePlanets() and updateText().
 => Make a variable-function called renderer, only updateView needs to be exposed.
 Call from elsewhere via renderer().updateView();
