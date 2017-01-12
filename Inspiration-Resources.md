@@ -5,8 +5,7 @@ Other planet apps:
 * Android apps:  
 ** Solar System VR https://play.google.com/store/apps/details?id=com.TrollLabs.SolarSystemVR&hl=en  
 ** The planets VR http://www.vrbites.com/games/the-planets-vr/  
-** Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en
-* Very good looking, but lots of head movement to get the info + info content not very educational.
+** Titan of Space https://play.google.com/store/apps/details?id=com.drashvr.titansofspacecb&hl=en Very good looking, but lots of head movement to get the info + info content not very educational.
 ** VR Cosmos
 * WebVR:   
 ** https://github.com/pindiespace/webvr-planets-babylon/blob/master/README.md ?  
