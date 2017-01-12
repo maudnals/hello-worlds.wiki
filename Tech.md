@@ -20,8 +20,8 @@ For instance, updateView() covers updateSky(), updatePlanets() and updateText().
 Call from elsewhere via renderer().updateView();
 
 ## Speech synthesis API
-https://codepen.io/SteveJRobertson/pen/emGWaR
-https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis
+* https://codepen.io/SteveJRobertson/pen/emGWaR  
+* https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis
 
 ## Learnings 
 * Everything must be an entity, can't wrap stuff in a div!  
