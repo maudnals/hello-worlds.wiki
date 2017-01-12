@@ -12,7 +12,7 @@ Caution: not compatible with AFrame's latest version (0.4).
 ## About A-Frame
 //aframe.io/docs/0.1.0/guide/entering-vr.html
 AFRAME uses an entity-component-system pattern.
-Component = a reusable and modular chunk of data that is plugged into an entity to add appearance, behavior, and/or functionality. We attach and configure a component to an entity using an HTML attribute for a component name and a inline-style-like syntax for the properties
+Component = a reusable and modular chunk of data that is plugged into an entity to add appearance, behavior, and/or functionality. We attach and configure a component to an entity using an HTML attribute for a component name and a inline-style-like syntax for the properties.  
 A-Frame Learnings: 
 * Everything must be an entity, can't wrap stuff in a div!  
 * Animations (+ transitions) are tricky, esp. visibility.  
