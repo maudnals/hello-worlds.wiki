@@ -19,6 +19,10 @@ For instance, updateView() covers updateSky(), updatePlanets() and updateText().
 => Make a variable-function called renderer, only updateView needs to be exposed.
 Call from elsewhere via renderer().updateView();
 
+## Speech synthesis API
+https://codepen.io/SteveJRobertson/pen/emGWaR
+https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis
+
 ## Learnings 
 * Everything must be an entity, can't wrap stuff in a div!  
 * Animations (+ transitions) are tricky, esp. visibility.  
