@@ -13,10 +13,11 @@ Caution: not compatible with AFrame's latest version (0.4).
 //aframe.io/docs/0.1.0/guide/entering-vr.html
 AFRAME uses an entity-component-system pattern.
 Component = a reusable and modular chunk of data that is plugged into an entity to add appearance, behavior, and/or functionality. We attach and configure a component to an entity using an HTML attribute for a component name and a inline-style-like syntax for the properties.  
-A-Frame Learnings: 
+A-Frame Learnings + tips/workarounds: 
 * Everything must be an entity, can't wrap stuff in a div!  
 * Animations (+ transitions) are tricky, esp. visibility.  
 * Mobile browsers bug on .append() --> can not really append elements dynamically. So first create them, then set the attributes dynamically.
+* Feedback on fuse: http://stackoverflow.com/questions/41490513/a-frame-cursor-with-visual-feedback
 
 ## JS patterns 
 Revealing module pattern.
