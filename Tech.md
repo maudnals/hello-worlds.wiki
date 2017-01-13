@@ -33,3 +33,7 @@ Call from elsewhere via renderer().updateView();
 
 ## JS learnings
 * Document.addEventListener("DOMContentLoaded")
+
+## Perf
+A simple img size reduction + jpg compression (check visually if works - used 75% jpg compression in sketch export)
+=> load time went from 5s to 1s.
